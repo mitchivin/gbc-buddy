@@ -61,6 +61,7 @@ This repository contains public product information only. The game's source is n
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
 - [Rugby 08](https://github.com/mitchivin/rugby08)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
+- [uScore](https://github.com/mitchivin/uscore)
 - [MitchIvin XP](https://mitchivin.com/)
 
 ## About
