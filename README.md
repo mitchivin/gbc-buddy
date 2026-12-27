@@ -10,7 +10,7 @@ Your buddies are your moves. Carry one to borrow its power, throw it across a ga
 
 ## The game
 
-You play a cat in a hood. You can carry one buddy at a time. Each buddy changes how you move, can be thrown through a gap, and becomes a place you can warp back to.
+You can carry one buddy at a time. Each buddy changes how you move, can be thrown through a gap, and becomes a place you can warp back to.
 
 | Buddy | Ability |
 | --- | --- |
