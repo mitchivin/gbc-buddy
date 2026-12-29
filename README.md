@@ -57,6 +57,7 @@ This repository contains public product information only. The game's source is n
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
 - [iPod Classic](https://github.com/mitchivin/ipod-classic)
 - [iPod Original](https://github.com/mitchivin/ipod-original)
+- [Kindle Keyboard](https://github.com/mitchivin/kindle-keyboard)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
 - [Rugby 08](https://github.com/mitchivin/rugby08)
